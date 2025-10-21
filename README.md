@@ -97,9 +97,9 @@ Dependencies
 
 Download
 ========
- * Windows releases: https://github.com/tpruvot/cpuminer-multi/releases
- * Git tree:   https://github.com/tpruvot/cpuminer-multi
-   * Clone with `git clone https://github.com/tpruvot/cpuminer-multi`
+ * Windows releases: https://github.com/rsgonsalvess/cpuminer-multi2/releases
+ * Git tree:   https://github.com/rsgonsalvess/cpuminer-multi2
+   * Clone with `git clone https://github.com/rsgonsalvess/cpuminer-multi2`
 
 Build
 =====
